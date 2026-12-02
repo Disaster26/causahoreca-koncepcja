@@ -308,6 +308,8 @@ section.rel{background:var(--grey)}
 .txt p,.txt ul{margin:0 0 14px}
 .txt a{color:var(--bordo)}
 .pgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:clamp(28px,4vw,72px);align-items:start}
+.pgrid.one{grid-template-columns:minmax(0,1fr)}
+.pgrid.one .pside{display:none}
 .pinfo{color:var(--mut);margin:0 0 6px;max-width:40em}
 .pmain .cta{margin-top:22px}
 .pctx{margin-top:28px;padding-top:18px;border-top:1px solid var(--line);color:var(--mut);font-size:16px;max-width:40em}
