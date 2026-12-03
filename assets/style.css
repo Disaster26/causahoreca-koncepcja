@@ -442,3 +442,18 @@ footer .logo svg{height:72px}
 .mfeat img{max-width:300px}
 }
 .btn[hidden],.fbfeed[hidden]{display:none}
+
+/* producent */
+.brandp{border:1px solid var(--line);background:#fff;padding:clamp(20px,2vw,32px);display:flex;flex-direction:column;gap:10px}
+.brandp p{margin:0}.brandp .btn{align-self:flex-start;margin-top:6px}
+.bn{font-size:clamp(26px,2.2vw,38px);font-weight:500;color:var(--ink);line-height:1.1}
+.bn span{display:block;font-size:15px;color:var(--mut);letter-spacing:.06em;text-transform:uppercase;margin-top:6px}
+.bdom{font-size:14px;color:var(--mut)}
+.parch{font-size:14px;color:var(--mut);margin-top:8px;padding-top:12px;border-top:1px solid var(--line)}
+.parch:hover{color:var(--bordo)}
+.brandbar{padding:clamp(28px,3vw,48px) 0 0}
+.bbgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
+.bbi{border-left:3px solid var(--bordo);background:var(--grey);padding:clamp(18px,2vw,28px);display:flex;flex-direction:column;gap:8px}
+.bbi p{margin:0;max-width:46em}
+.bwww{color:var(--bordo);font-size:15px;text-decoration:none;align-self:flex-start}
+.bwww:hover{text-decoration:underline}
