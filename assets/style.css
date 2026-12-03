@@ -414,3 +414,31 @@ footer .logo svg{height:72px}
 @media (max-width:767px) and (max-height:700px){
 .hero-in{padding-top:90px}
 }
+
+/* fanpage Facebook */
+.fbsec{padding-top:0}
+.fbcard{display:flex;gap:clamp(20px,3vw,48px);align-items:center;background:#F7F1F4;padding:clamp(28px,4vw,56px);border-left:4px solid var(--bordo)}
+.fbi{flex:none;width:clamp(56px,5vw,84px);height:auto;fill:#1877F2}
+.fbtx h2{font-size:clamp(26px,2.2vw,40px);margin-bottom:8px}
+.fbtx p{color:var(--mut);margin:0}
+.fbbtn{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn-l{background:#fff;color:var(--bordo);box-shadow:inset 0 0 0 1.5px var(--bordo)}
+.btn-l:hover{background:#F4E6EE}
+.fbinfo{font-size:14px;margin-top:12px !important}
+.fbfeed{margin-top:24px;display:flex;justify-content:center}
+.fbfeed iframe{width:100%;max-width:500px;height:640px;border:0;background:#fff}
+/* marka wyrozniona */
+.mfeat{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,72px);align-items:center;padding:clamp(28px,4vw,56px);margin-bottom:clamp(32px,4vw,56px);background:#F7F1F4}
+.mfeat img{width:100%;max-width:520px;height:auto}
+.mfeat h2{font-size:clamp(28px,2.4vw,44px);margin:4px 0 12px}
+.mfeat p{color:var(--mut);margin:0 0 10px}
+.mfeat a{color:var(--bordo)}
+.mfk{font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--bordo) !important}
+@media (max-width:767px){
+.fbcard{flex-direction:column;align-items:flex-start}
+.fbbtn .btn{width:100%;justify-content:center}
+.fbfeed iframe{height:560px}
+.mfeat{grid-template-columns:1fr}
+.mfeat img{max-width:300px}
+}
+.btn[hidden],.fbfeed[hidden]{display:none}

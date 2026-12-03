@@ -64,3 +64,5 @@ if(f){
   });
 }
 })();
+
+(function(){var b=document.getElementById('fbpokaz'),f=document.getElementById('fbfeed');if(!b||!f)return;b.addEventListener('click',function(){f.hidden=false;if(!f.firstChild){var w=Math.max(180,Math.min(500,f.clientWidth||500)),i=document.createElement('iframe');i.style.maxWidth=w+'px';i.title='Posty CAUSA HORECA na Facebooku';i.loading='lazy';i.src='https://www.facebook.com/plugins/page.php?href='+encodeURIComponent('https://www.facebook.com/CAUSAHORECA')+'&tabs=timeline&width='+w+'&height=640&small_header=true&adapt_container_width=true&hide_cover=false&show_facepile=false';f.appendChild(i)}f.hidden=false;b.hidden=true})})();
