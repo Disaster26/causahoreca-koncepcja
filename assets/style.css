@@ -381,3 +381,36 @@ form{position:relative}
 @media (min-width:1900px){
 .cards{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
 }
+
+/* logo w proporcji jak na obecnej stronie (ok. 225 x 100 px) */
+html{scroll-padding-top:104px}
+.top .wrap{height:124px}
+.logo svg{height:104px}
+.top.solid .wrap{height:92px}
+.top.solid .logo svg{height:74px}
+.jumpw{top:92px}
+footer .logo svg{height:80px}
+.mmenu .mh .logo svg{height:58px}
+.hero-in{padding-top:160px}
+@media (min-width:1900px){
+.top .wrap{height:148px}
+.logo svg{height:128px}
+.top.solid .wrap{height:100px}
+.top.solid .logo svg{height:82px}
+.jumpw{top:100px}
+footer .logo svg{height:92px}
+}
+@media (max-width:767px){
+html{scroll-padding-top:76px}
+.top .wrap{height:84px}
+.logo svg{height:64px}
+.top.solid .wrap{height:66px}
+.top.solid .logo svg{height:50px}
+.jumpw{top:66px}
+.hero-in{padding-top:104px}
+footer .logo svg{height:72px}
+.mmenu .mh .logo svg{height:54px}
+}
+@media (max-width:767px) and (max-height:700px){
+.hero-in{padding-top:90px}
+}
